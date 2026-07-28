@@ -12,9 +12,9 @@
     "type-check": "tsc --noEmit"
   },
   "devDependencies": {
-    "@crxjs/vite-plugin": "^2.2.0",
-    "@typescript-eslint/eslint-plugin": "^7.18.0",
-    "@typescript-eslint/parser": "^7.18.0",
+    "@crxjs/vite-plugin": "^2.7.1",
+    "@typescript-eslint/eslint-plugin": "^8.65.0",
+    "@typescript-eslint/parser": "^8.65.0",
     "chrome-types": "^0.1.375",
     "eslint": "^8.57.0",
     "eslint-config-prettier": "^9.1.0",
@@ -22,6 +22,6 @@
     "eslint-plugin-prettier": "^5.1.3",
     "prettier": "^3.3.3",
     "typescript": "^5.9.2",
-    "vite": "^7.1.4"
+    "vite": "^7.3.5"
   }
 }
